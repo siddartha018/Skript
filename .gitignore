@@ -18,7 +18,6 @@ local.properties
 .classpath
 
 ### VS CODE ###
-.vscode/
 
 # External tool builders
 .externalToolBuilders/
@@ -232,3 +231,5 @@ test_runners/
 
 ## Mac MetaData
 **/.DS_Store
+config.bat
+node_modules
